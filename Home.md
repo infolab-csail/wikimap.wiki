@@ -1,8 +1,8 @@
-Welcome to the wikimap wiki!
+Welcome to the WikiMap wiki!
 
 ## Notes
 
-To graph with lables, 
+To graph with labels, 
 ```Python
 print 'Showing graph now.'
 nx.draw(G,with_labels=True)
